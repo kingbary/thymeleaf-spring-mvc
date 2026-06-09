@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
-    <link rel="stylesheet" th:href="@{/css/styles.css}" />
 </head>
 <body>
-<p th:text="'The time on the server is ' + ${theDate}" class="funny"></p>
+<h1>Hello World of Spring!</h1>
+Student Name: <span th:text="${param.studentName}"></span>
+<p th:text="${message}"></p>
 </body>
 </html>

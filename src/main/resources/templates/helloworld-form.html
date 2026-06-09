@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello world - Input Form</title>
+</head>
+<body>
+<form th:action="@{/processFormVersionThree}" method="POST">
+  <label for="studentName">Your name</label>
+  <input type="text" name="studentName" id="studentName" placeholder="Enter your name">
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>

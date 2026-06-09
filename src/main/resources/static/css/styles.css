@@ -2,3 +2,8 @@
     font-style: italic;
     color: green;
 }
+
+form{
+    display: flex;
+    flex-direction: column;
+}
